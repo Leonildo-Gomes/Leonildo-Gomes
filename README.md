@@ -1,115 +1,193 @@
-## 👋🏾 Olá, eu sou o Leonildo Gomes
+# Leonildo Gomes, BSc — Senior Backend Developer
 
-Desenvolvedor Fullstack com mais de 8 anos de experiência em **desenvolvimento de sistemas empresariais e públicos**, com foco em **aplicações web**, **integrações back-end**, e **eficiência de processos administrativos**. Tenho paixão por resolver problemas reais através da tecnologia e sou comprometido com a melhoria contínua e boas práticas de desenvolvimento.
+<div align="center">
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonildo-gomes/)
-[![Facebook]( https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Leonildo1)
+[![Portfolio](https://img.shields.io/badge/🎵_Sonic_Portfolio-1DB954?style=for-the-badge&logoColor=white)](https://leonildo-portfolio-ten.vercel.app/no)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonildo-gomes-java-backend-developer/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leonildo-Gomes)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leogomescv@gmail.com)
 
----
+**Oslo, Norge** · Open to Work · Senior Backend Developer
 
-## 👋🏾 Hello, I'm Leonildo Gomes
-
-Fullstack developer with over 8 years of experience in **enterprise and public sector systems development**, focused on **web applications**, **backend integrations**, and **administrative process efficiency**. I'm passionate about solving real-world problems through technology and committed to continuous improvement and best development practices.
-
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonildo-gomes/)
-[![Facebook]( https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Leonildo1)
-
----
-
-### 🏛️ Experiência com Sistemas Públicos / Experience with Public Sector Systems
-
-🇧🇷 Tenho sólida experiência no desenvolvimento de **aplicações críticas para a função pública**, especialmente em colaboração com **Ministérios das Finanças** e outras entidades governamentais em Cabo Verde. Trabalhei em projetos de grande impacto relacionados a:
-
-- 💰 **Gestão e execução financeira pública**  
-- 📊 **Elaboração e monitoramento de orçamento do Estado**
-- 🧾 **Prestação de contas e relatórios de execução orçamental**
-- 👥 **Gestão de ausências e assiduidade (Recursos Humanos)**
-- 🏗️ **Gestão de investimentos e projetos públicos**
-
-> Atuei em todas as fases dos projetos: desde análise funcional, arquitetura e desenvolvimento até  manutenção, garantindo **eficiência**, **transparência** e **aderência às normas da administração pública**.
-
----
-
-🇬🇧 I have solid experience in developing **critical applications for public administration**, especially in collaboration with the **Ministries of Finance** and other government institutions in Cabo Verde. I have worked on high-impact projects related to:
-
-- 💰 **Public financial management and execution**  
-- 📊 **State budget planning and monitoring**
-- 🧾 **Reporting and accountability of public expenditure**
-- 👥 **Absence and attendance management (HR)**
-- 🏗️ **Public investment and project management**
-
-> I participated in all project phases: from functional analysis, architecture, and development to  maintenance, ensuring **efficiency**, **transparency**, and **compliance with public sector standards**.
-
----
-
-### 🛠️ Tecnologias e Ferramentas / Technologies and Tools
-
-
-#### 💻 Back-end
-<div style="display: inline_block">
-  <img alt="Java" title="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img alt="Hibernate" title="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white"/>
-  <img alt="Maven" title="Maven" src="https://img.shields.io/badge/apachemaven-C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white"/>
-</div>
-
-#### 🌐 Front-end
-<div style="display: inline_block">
-  <img alt="JavaScript" title="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img alt="TypeScript" title="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="HTML" title="HTML" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS" title="CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="Tailwind CSS" title="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img alt="React" title="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="React Router" title="React Router" src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white"/>
-  <img alt="React Hook Form" title="React Hook Form" src="https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white"/>
-  <img alt="Zod" title="Zod" src="https://img.shields.io/badge/zod-%233068b7.svg?style=for-the-badge&logo=zod&logoColor=white"/>
-  <img alt="Context-API" title="Context-API" src="https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react"/>
-  <img alt="Vite" title="Vite" src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white"/>
-</div>
-
-#### 📱 Mobile
-<div style="display: inline_block">
-  <img alt="Flutter" title="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img alt="Dart" title="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-</div>
-
-#### 🗄️ Bancos de Dados
-
-<div style="display: inline_block">
-  <img alt="Oracle" title="Oracle" src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=black"/>
-  <img alt="PostgreSQL" title="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img alt="MySQL" title="MySQL" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img alt="SQLite" title="SQLite" src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</div>
-
-#### 💻 IDEs/Editors
-<div style="display: inline_block">
-  <img alt="Visual Studio Code" title="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img alt="Eclipse" title="Eclipse" src="https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white"/>
-  <img alt="Android Studio" title="Android Studio" src="https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white"/>
-</div>
-
-#### ☁️ Outros
-<div style="display: inline_block">
-  <img alt="Firebase" title="Firebase" src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase"/>
 </div>
 
 ---
 
-### 📈 Estatísticas do GitHub / GitHub Stats
+## 🚀 Impact at a Glance
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Leonildo-Gomes&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-  <img 
-    align="left" 
-    alt="Top Langs" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leonildo-Gomes&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-</p>
+<div align="center">
+
+| ⚡ 97%                   | 🚀 75%                  | 👥 700+             | 📋 1.200          |
+| ------------------------ | ----------------------- | ------------------- | ----------------- |
+| Approval cycle reduction | Query performance boost | Public sector users | Projects migrated |
+| 3 weeks → 4 hours        | Oracle tuning           | SAO System          | Climate budget    |
+
+</div>
+
+---
+
+## 👨🏾‍💻 About Me
+
+Senior Backend Developer with **9+ years** building critical financial systems for the public sector. Specialized in **Java & Spring Boot**, with a proven track record of digital transformation in high-complexity environments.
+
+> _"I want my code to have real impact on people's lives. I prefer a system that serves 700 public employees and transforms 3-week processes into 4 hours, over an app with millions of users but no purpose."_
+
+Currently based in **Oslo, Norway** — available for Senior Backend Developer positions, especially in Java, Spring Boot and critical financial systems.
+
+---
+
+## 🏛️ Key Projects
+
+### 🏛️ [SAO — Budget Approval System](https://leonildo-portfolio-ten.vercel.app/no/projects/sao) `Confidential`
+
+> Government budget management platform for 700+ public sector users in Cape Verde
+
+- ⚡ **97% reduction** in approval cycle (3 weeks → 4 hours)
+- 🗑️ **100% elimination** of paper-based processes
+- 🏗️ **Stack:** Java · Spring Boot · BPMN 2.0 · Oracle PL/SQL · REST APIs
+
+### 🔐 [HR Biometric System](https://leonildo-portfolio-ten.vercel.app/no/projects/hr-biometric) `Confidential`
+
+> Attendance management with biometric device integration via REST API
+
+- 📊 **1.000+ records/day** processed automatically
+- 👥 **300+ employees** — zero manual errors
+- 🏗️ **Stack:** Java · Spring Boot · REST API · PostgreSQL · Docker
+
+### 🌱 [Climate Budget Module](https://leonildo-portfolio-ten.vercel.app/no/projects/climate-budget) `Confidential`
+
+> Climate finance tracking integrated into the national budget system
+
+- 📦 **1.200 projects** migrated with full data integrity
+- 📊 Base for official transparency reports
+- 🏗️ **Stack:** Java · Oracle PL/SQL · SQL Tuning · ReportBuilder
+
+### 📅 [Tidly — Absence Manager](https://github.com/Leonildo-Gomes/tidly-absense-manager-frontend) `Open Source`
+
+> SaaS absence management for Norwegian companies — Arbeidsmiljøloven compliant
+
+- 🇳🇴 **Full compliance** with Norwegian Labor Law (ferie, egenmelding, sykmelding)
+- 🏗️ Multi-tenant architecture with RBAC
+- 🏗️ **Stack:** Java 21 · Spring Boot 4 · Next.js 16 · TypeScript · PostgreSQL · Clerk
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend — Core Strength
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring-security&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=Hibernate&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
+
+### Database
+
+![Oracle](https://img.shields.io/badge/Oracle_PL/SQL-F80000?style=flat-square&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+### Cloud & DevOps
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+### Testing & Monitoring
+
+![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+
+### Architecture & Practices
+
+![Microservices](https://img.shields.io/badge/Microservices-1DB954?style=flat-square&logoColor=white)
+![BPMN](https://img.shields.io/badge/BPMN_2.0-FF6B35?style=flat-square&logoColor=white)
+![Multi--tenant](https://img.shields.io/badge/Multi--tenant_RBAC-7B68EE?style=flat-square&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-0052CC?style=flat-square&logo=jira&logoColor=white)
+
+---
+
+## 💼 Professional Experience
+
+| Period    | Role                             | Company                                  | Key Impact                                                |
+| --------- | -------------------------------- | ---------------------------------------- | --------------------------------------------------------- |
+| 2025      | IT Consultant                    | ADELANTE Knowledge & Development, Madrid | Climate budget module · Excel-to-system API               |
+| 2025      | Java Consultant / System Analyst | CONTEXT – Solutions LDA, Cape Verde      | IGRPWEB multi-tenant platform · 100% fiscal compliance    |
+| 2017–2025 | Senior System Developer          | Ministry of Finance, Cape Verde          | **97% cycle reduction · 75% query perf · 40% dev cycles** |
+| 2016      | Junior System Developer          | Ministry of Finance, Cape Verde          | 200+ investment projects evaluated                        |
+
+---
+
+## 🎓 Education & Certifications
+
+- 🎓 **BSc Computer Science** — Universidade de Mindelo, Cape Verde (2009–2015)
+  - Recognised as Norwegian bachelor equivalent by HK-dir (2024)
+- 📜 **SQL Tuning, Advanced PL/SQL & Cloud Integration** — Oracle University (2022)
+- 🇳🇴 **Norwegian B1/B2** — Oslo Voksenopplæring Helsfyr (2023–2025)
+- 🔄 **Java & Spring Boot Advanced** — Kubernetes, Kafka, AWS, CI/CD (2026, ongoing)
+
+---
+
+## 🤖 AI in my Workflow
+
+I use AI tools daily to write better code and be more productive:
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=github&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_CLI-4285F4?style=flat-square&logo=google&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Leonildo-Gomes&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leonildo-Gomes&theme=tokyonight&layout=compact&hide_border=true&langs_count=8" />
+</div>
+
+---
+
+## 🌍 Languages
+
+| Language      | Level  |
+| ------------- | ------ |
+| 🇵🇹 Portuguese | Native |
+| 🇬🇧 English    | B1     |
+| 🇳🇴 Norwegian  | B2     |
+
+---
+
+<div align="center">
+
+**🎵 See my full portfolio →** [leonildo-portfolio-ten.vercel.app](https://leonildo-portfolio-ten.vercel.app/no)
+
+_Senior Backend Developer · Java & Spring Boot · Oslo, Norway_
+
+</div>
+uage | Level |
+|----------|-------|
+| 🇵🇹 Portuguese | Native |
+| 🇬🇧 English | B1 |
+| 🇳🇴 Norwegian | B2 |
+
+---
+
+<div align="center">
+
+**🎵 See my full portfolio →** [leonildo-portfolio-ten.vercel.app](https://leonildo-portfolio-ten.vercel.app/no)
+
+*Senior Backend Developer · Java & Spring Boot · Oslo, Norway*
+
+</div>

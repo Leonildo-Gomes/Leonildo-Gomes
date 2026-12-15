@@ -1,4 +1,4 @@
-# Leonildo Gomes, BSc — Senior Backend Developer
+# Leonildo Gomes — Systems Developer (Java) | Backend for public-sector finance and budgeting systems | Oracle PL/SQL · Spring Boot
 
 <div align="center">
 

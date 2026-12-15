@@ -17,10 +17,10 @@
 
 <div align="center">
 
-| ⚡ 97%                   | 🚀 75%                  | 👥 700+             | 📋 1.200          |
+| ⚡ 3 weeks → 4 hours      | 🚀 75%                  | 👥 700+             | 📋 1.200          |
 | ------------------------ | ----------------------- | ------------------- | ----------------- |
 | Approval cycle reduction | Query performance boost | Public sector users | Projects migrated |
-| 3 weeks → 4 hours        | Oracle tuning           | SAO System          | Climate budget    |
+|                          | Oracle tuning           | SAO System          | Climate budget    |
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## 👨🏾‍💻 About Me
 
-Senior Backend Developer with **9+ years** building critical financial systems for the public sector. Specialized in **Java & Spring Boot**, with a proven track record of digital transformation in high-complexity environments.
+I'm a backend Java developer with 10 years of experience in public-sector finance and budgeting systems in Cape Verde: Java Enterprise (IGRPWEB), Oracle PL/SQL, system integration and performance optimization. In 2026 I worked with Spring Boot and Spring Security on a core banking system for the national Treasury, in a team of four developers.
 
 > _"I want my code to have real impact on people's lives. I prefer a system that serves 700 public employees and transforms 3-week processes into 4 hours, over an app with millions of users but no purpose."_
 
@@ -42,9 +42,9 @@ Currently based in **Oslo, Norway** — available for Senior Backend Developer p
 
 > Government budget management platform for 700+ public sector users in Cape Verde
 
-- ⚡ **97% reduction** in approval cycle (3 weeks → 4 hours)
+- ⚡ **3 weeks → 4 hours* in approval cycle
 - 🗑️ **100% elimination** of paper-based processes
-- 🏗️ **Stack:** Java · Spring Boot · BPMN 2.0 · Oracle PL/SQL · REST APIs
+- 🏗️ **Stack:** Java  · BPMN 2.0 · Oracle PL/SQL · REST APIs
 
 ### 🔐 [HR Biometric System](https://leonildo-portfolio-ten.vercel.app/no/projects/hr-biometric) `Confidential`
 

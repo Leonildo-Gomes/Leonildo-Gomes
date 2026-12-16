@@ -19,7 +19,7 @@
 
 <div align="center">
 
-| ⚡ 3 weeks → 4 hours     | 🚀 75%                  | 👥 700+             | 📋 1.200+          |
+| ⚡ 3 weeks → 4 hours     | 🚀 75%                  | 👥 700+             | 📋 1,200+          |
 | ------------------------ | ----------------------- | ------------------- | ----------------- |
 | Approval cycle reduction | Query performance boost | Public sector users | Projects imported |
 | SAO System               | Oracle tuning           | SAO System          | Climate budget    |
@@ -65,7 +65,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 
 ### 📅 [Tidly — Absence Manager](https://github.com/Leonildo-Gomes/tidly-absense-manager-frontend) `Open Source`
 
-> SaaS absence management for Norwegian companies - work in progress
+> SaaS absence management for Norwegian companies — work in progress
 
 - 🏗️ **Stack:** Java 21 · Spring Boot 4 · Next.js 16 · TypeScript · PostgreSQL 
 
@@ -150,11 +150,11 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 ## Courses
 
 - 🔄 **DevOps** – Rocketseat (2026, in progress): Docker and Terraform/IaC completed; CI/CD in progress.
-- **Kotlin Fundamentals** – Rocketseat (nov. 2026): null safety, data/sealed classes, collections, lambdas, and higher-order functions.
+- **Kotlin Fundamentals** – Rocketseat (Nov. 2026): null safety, data/sealed classes, collections, lambdas, and higher-order functions.
 - **Microservices with Spring Cloud** – Rocketseat (Apr. 2026, 3 hours): inter-service communication, Eureka Server, OpenFeign, RestTemplate, Spring Cloud Gateway, Docker.
-- **Java & Spring Boot** — Rocketseat (2026): Spring Data JPA, Spring Security, Swagger/OpenAPI, JUnit & Mockito, SonarQube & JaCoCo, Prometheus & Grafana, deployment to AWS.
-- 📜 **Oracle Database 12c: SQL Tuning & Advanced PL/SQL** - Oracle University, 2022
-- **Application Development & Integration on Oracle Cloud** - Oracle University, 2019
+- **Java & Spring Boot** – Rocketseat (2026): Spring Data JPA, Spring Security, Swagger/OpenAPI, JUnit & Mockito, SonarQube & JaCoCo, Prometheus & Grafana, deployment to AWS.
+- 📜 **Oracle Database 12c: SQL Tuning & Advanced PL/SQL** – Oracle University (2022)
+- **Application Development & Integration on Oracle Cloud** – Oracle University (2019)
 
 ---
 

@@ -68,7 +68,6 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 
 > SaaS absence management for Norwegian companies - Work in progress
 
-- 🏗️ Multi-tenant architecture with RBAC
 - 🏗️ **Stack:** Java 21 · Spring Boot 4 · Next.js 16 · TypeScript · PostgreSQL 
 
 ---

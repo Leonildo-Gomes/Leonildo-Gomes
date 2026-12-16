@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leonildo-Gomes)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leogomescv@gmail.com)
 
-**Oslo, Norge** · Open to Work · Systems Developer (Java)
+**Oslo, Norge** · Open to Work · System Developer (Java)
 
 </div>
 

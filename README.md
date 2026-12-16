@@ -1,6 +1,6 @@
 # Leonildo Gomes
 
-## Systems Developer (Java) | Backend for public-sector finance and budgeting systems | Oracle PL/SQL · Spring Boot
+## System Developer (Java) | Backend for public-sector finance and budgeting systems | Oracle PL/SQL · Spring Boot
 
 <div align="center">
 
@@ -82,7 +82,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 ![PL/SQL](https://img.shields.io/badge/PL/SQL-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=Hibernate&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API_FULL-02569B?style=flat-square&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logoColor=white)
 ![BPMN](https://img.shields.io/badge/BPMN_2.0-FF6B35?style=flat-square&logoColor=white)
 ![SQL Tuning](https://img.shields.io/badge/SQL_Tuning-F80000?style=flat-square&logo=oracle&logoColor=white)
 
@@ -139,13 +139,11 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 
 - 🎓 **Management Information Systems** — Universidade de Mindelo, Cape Verde (2009–2015)
   - Recognised as Norwegian bachelor equivalent by HK-dir (2024)
-  - 🇳🇴 **Norwegian B1/B2** — Oslo Voksenopplæring Helsfyr (2023–2025)
+- 🇳🇴 **Norwegian B1/B2** — Oslo Voksenopplæring Helsfyr (2023–2025)
 
 ---
 
----
-
-## Certifications
+## Courses
 
 - 🔄 **DevOps** – Rocketseat (2026, in progress): Docker and Terraform/IaC completed; CI/CD in progress.
 - **Kotlin Fundamentals** – Rocketseat (nov. 2026)- null safety, data/sealed classes, collections, lambdas, and higher-order functions.
@@ -188,6 +186,6 @@ I use AI tools daily to write better code and be more productive:
 
 **🎵 See my full portfolio →** [leonildo-portfolio-ten.vercel.app](https://leonildo-portfolio-ten.vercel.app/no)
 
-_Systems Developer (Java) · Oslo, Norway_
+_System Developer (Java) · Oslo, Norway_
 
 </div>

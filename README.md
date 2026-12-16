@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leonildo-Gomes)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leogomescv@gmail.com)
 
-**Oslo, Norge** · Open to Work · System Developer (Java)
+**Oslo, Norway** · Open to Work · System Developer (Java)
 
 </div>
 
@@ -19,9 +19,9 @@
 
 <div align="center">
 
-| ⚡ 3 weeks → 4 hours     | 🚀 75%                  | 👥 700+             | 📋 1.200          |
+| ⚡ 3 weeks → 4 hours     | 🚀 75%                  | 👥 700+             | 📋 1.200+          |
 | ------------------------ | ----------------------- | ------------------- | ----------------- |
-| Approval cycle reduction | Query performance boost | Public sector users | Projects migrated |
+| Approval cycle reduction | Query performance boost | Public sector users | Projects imported |
 | SAO System               | Oracle tuning           | SAO System          | Climate budget    |
 
 </div>
@@ -52,7 +52,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 
 > Attendance management with biometric device integration via REST API
 
-- 📊 **1.000+ records/day**
+- 📊 **1,000+ records/day**
 - 👥 **Absences for 300+ employees**
 - 🏗️ **Stack:** Java Enterprise (IGRPWEB) · REST API · Oracle · BPMN 2.0 (Activiti)
 
@@ -65,7 +65,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 
 ### 📅 [Tidly — Absence Manager](https://github.com/Leonildo-Gomes/tidly-absense-manager-frontend) `Open Source`
 
-> SaaS absence management for Norwegian companies - Work in progress
+> SaaS absence management for Norwegian companies - work in progress
 
 - 🏗️ **Stack:** Java 21 · Spring Boot 4 · Next.js 16 · TypeScript · PostgreSQL 
 
@@ -150,9 +150,9 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 ## Courses
 
 - 🔄 **DevOps** – Rocketseat (2026, in progress): Docker and Terraform/IaC completed; CI/CD in progress.
-- **Kotlin Fundamentals** – Rocketseat (nov. 2026)- null safety, data/sealed classes, collections, lambdas, and higher-order functions.
+- **Kotlin Fundamentals** – Rocketseat (nov. 2026): null safety, data/sealed classes, collections, lambdas, and higher-order functions.
 - **Microservices with Spring Cloud** – Rocketseat (Apr. 2026, 3 hours): inter-service communication, Eureka Server, OpenFeign, RestTemplate, Spring Cloud Gateway, Docker.
-- **Java & Spring Boot** — Rocketseat (2026)- Spring Data JPA, Spring Security, Swagger/OpenAPI, JUnit & Mockito, SonarQube & JaCoCo, Prometheus & Grafana, deploy in AWS.
+- **Java & Spring Boot** — Rocketseat (2026): Spring Data JPA, Spring Security, Swagger/OpenAPI, JUnit & Mockito, SonarQube & JaCoCo, Prometheus & Grafana, deployment to AWS.
 - 📜 **Oracle Database 12c: SQL Tuning & Advanced PL/SQL** - Oracle University, 2022
 - **Application Development & Integration on Oracle Cloud** - Oracle University, 2019
 
@@ -173,7 +173,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 | ------------- | ------------------------------------------------------------- |
 | 🇵🇹 Portuguese | Native                                                        |
 | 🇳🇴 Norwegian  | spoken B2, listening B2, written B1, reading B1 (Norskprøven) |
-| 🇬🇧 English    | limited working / B1 reading                                  |
+| 🇬🇧 English    | Limited working / B1 reading                                  |
 
 ---
 

@@ -34,7 +34,7 @@ I'm a backend Java developer with 10 years of experience in public-sector financ
 
 > _"I want my code to have a real impact on people's lives. I'd rather build a system that serves 700+ users in 9 locations and cuts a 3-week approval process to 4 hours than an app with millions of users and no purpose."_
 
-Based in Oslo, Norway, and available immediately for Java developer, backend developer and systems developer roles. Norwegian: spoken B2, written B1 (Norskprøven).
+Based in Oslo, Norway, and available immediately for Java developer, backend developer and system developer roles. Norwegian: spoken B2, written B1 (Norskprøven).
 
 ---
 
@@ -60,8 +60,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 
 > Climate finance tracking integrated into the national budget system
 
-- 📦 **1.200+ projects** migrated 
-- 📊 Base for official transparency reports
+- 📦 **1,200+ projects imported from Excel** 
 - 🏗️ **Stack:** Java · Oracle PL/SQL · SQL Tuning · ReportBuilder
 
 ### 📅 [Tidly — Absence Manager](https://github.com/Leonildo-Gomes/tidly-absense-manager-frontend) `Open Source`
@@ -153,8 +152,9 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 - 🔄 **DevOps** – Rocketseat (2026, in progress): Docker and Terraform/IaC completed; CI/CD in progress.
 - **Kotlin Fundamentals** – Rocketseat (nov. 2026)- null safety, data/sealed classes, collections, lambdas, and higher-order functions.
 - **Microservices with Spring Cloud** – Rocketseat (Apr. 2026, 3 hours): inter-service communication, Eureka Server, OpenFeign, RestTemplate, Spring Cloud Gateway, Docker.
-- **Java & Spring Boot** — Rocketseat (2026)- Spring Data JPA, Spring Security, Swagger/OpenAPI, JUnit og Mockito, SonarQube og JaCoCo, Prometheus og Grafana, deploy på AWS.
-- 📜 **SQL Tuning, Advanced PL/SQL & Cloud Integration** — Oracle University (2022)
+- **Java & Spring Boot** — Rocketseat (2026)- Spring Data JPA, Spring Security, Swagger/OpenAPI, JUnit & Mockito, SonarQube & JaCoCo, Prometheus & Grafana, deploy in AWS.
+- 📜 **Oracle Database 12c: SQL Tuning & Advanced PL/SQL** - Oracle University, 2022
+- **Application Development & Integration on Oracle Cloud** - Oracle University, 2019
 
 ---
 
@@ -173,7 +173,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 | ------------- | ------------------------------------------------------------- |
 | 🇵🇹 Portuguese | Native                                                        |
 | 🇳🇴 Norwegian  | spoken B2, listening B2, written B1, reading B1 (Norskprøven) |
-| 🇬🇧 English    | B limited working / B1 reading                                |
+| 🇬🇧 English    | limited working / B1 reading                                  |
 
 ---
 

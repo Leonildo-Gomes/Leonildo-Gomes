@@ -60,7 +60,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 
 > Climate finance tracking integrated into the national budget system
 
-- 📦 **1.200 projects** migrated with full data integrity
+- 📦 **1.200+ projects** migrated 
 - 📊 Base for official transparency reports
 - 🏗️ **Stack:** Java · Oracle PL/SQL · SQL Tuning · ReportBuilder
 
@@ -69,7 +69,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 > SaaS absence management for Norwegian companies - Work in progress
 
 - 🏗️ Multi-tenant architecture with RBAC
-- 🏗️ **Stack:** Java 21 · Spring Boot 4 · Next.js 16 · TypeScript · PostgreSQL · Clerk
+- 🏗️ **Stack:** Java 21 · Spring Boot 4 · Next.js 16 · TypeScript · PostgreSQL 
 
 ---
 
@@ -121,6 +121,12 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
 
+### AI-assisted development
+
+![Claude](https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_CLI-4285F4?style=flat-square&logo=google&logoColor=white)
+
 ---
 
 ## 💼 Professional Experience
@@ -150,16 +156,6 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 - **Microservices with Spring Cloud** – Rocketseat (Apr. 2026, 3 hours): inter-service communication, Eureka Server, OpenFeign, RestTemplate, Spring Cloud Gateway, Docker.
 - **Java & Spring Boot** — Rocketseat (2026)- Spring Data JPA, Spring Security, Swagger/OpenAPI, JUnit og Mockito, SonarQube og JaCoCo, Prometheus og Grafana, deploy på AWS.
 - 📜 **SQL Tuning, Advanced PL/SQL & Cloud Integration** — Oracle University (2022)
-
----
-
-## 🤖 AI in my Workflow
-
-I use AI tools daily to write better code and be more productive:
-
-![Claude](https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_CLI-4285F4?style=flat-square&logo=google&logoColor=white)
 
 ---
 

@@ -21,7 +21,7 @@
 | ⚡ 3 weeks → 4 hours      | 🚀 75%                  | 👥 700+             | 📋 1.200          |
 | ------------------------ | ----------------------- | ------------------- | ----------------- |
 | Approval cycle reduction | Query performance boost | Public sector users | Projects migrated |
-|                          | Oracle tuning           | SAO System          | Climate budget    |
+| SAO System               | Oracle tuning           | SAO System          | Climate budget    |
 
 </div>
 
@@ -31,9 +31,9 @@
 
 I'm a backend Java developer with 10 years of experience in public-sector finance and budgeting systems in Cape Verde: Java Enterprise (IGRPWEB), Oracle PL/SQL, system integration and performance optimization. In 2026 I worked with Spring Boot and Spring Security on a core banking system for the national Treasury, in a team of four developers.
 
-> _"I want my code to have real impact on people's lives. I prefer a system that serves 700 public employees and transforms 3-week processes into 4 hours, over an app with millions of users but no purpose."_
+> _"I want my code to have a real impact on people's lives. I'd rather build a system that serves 700+ users in 9 locations and cuts a 3-week approval process to 4 hours than an app with millions of users and no purpose."_
 
-Currently based in **Oslo, Norway** — available for Senior Backend Developer positions, especially in Java, Spring Boot and critical financial systems.
+Based in Oslo, Norway, and available immediately for Java developer, backend developer and systems developer roles. Norwegian: spoken B2, written B1 (Norskprøven).
 
 ---
 
@@ -44,16 +44,16 @@ Currently based in **Oslo, Norway** — available for Senior Backend Developer p
 > Government budget management platform for 700+ public sector users in Cape Verde
 
 - ⚡ **3 weeks → 4 hours* in approval cycle
-- 🗑️ **100% elimination** of paper-based processes
-- 🏗️ **Stack:** Java  · BPMN 2.0 · Oracle PL/SQL · REST APIs
+- 🗑️ ** Elimination** of paper-based processes
+- 🏗️ **Stack:** Java Enterprise (IGRPWEB) · BPMN 2.0 (Activiti) · Oracle · PL/SQL · REST APIs
 
 ### 🔐 [HR Biometric System](https://leonildo-portfolio-ten.vercel.app/no/projects/hr-biometric) `Confidential`
 
 > Attendance management with biometric device integration via REST API
 
-- 📊 **1.000+ records/day** processed automatically
-- 👥 **300+ employees** — zero manual errors
-- 🏗️ **Stack:** Java · Spring Boot · REST API · PostgreSQL · Docker
+- 📊 **1.000+ records/day** 
+- 👥 **Absences for 300+ employees** 
+- 🏗️ **Stack:** Java Enterprise (IGRPWEB) · REST API · Oracle · BPMN 2.0 (Activiti)
 
 ### 🌱 [Climate Budget Module](https://leonildo-portfolio-ten.vercel.app/no/projects/climate-budget) `Confidential`
 
@@ -65,9 +65,8 @@ Currently based in **Oslo, Norway** — available for Senior Backend Developer p
 
 ### 📅 [Tidly — Absence Manager](https://github.com/Leonildo-Gomes/tidly-absense-manager-frontend) `Open Source`
 
-> SaaS absence management for Norwegian companies — Arbeidsmiljøloven compliant
+> SaaS absence management for Norwegian companies - Work in progress
 
-- 🇳🇴 **Full compliance** with Norwegian Labor Law (ferie, egenmelding, sykmelding)
 - 🏗️ Multi-tenant architecture with RBAC
 - 🏗️ **Stack:** Java 21 · Spring Boot 4 · Next.js 16 · TypeScript · PostgreSQL · Clerk
 
@@ -123,28 +122,36 @@ Currently based in **Oslo, Norway** — available for Senior Backend Developer p
 
 | Period    | Role                             | Company                                  | Key Impact                                                |
 | --------- | -------------------------------- | ---------------------------------------- | --------------------------------------------------------- |
+| 2026     | Senior Java Developer             | OPENTEC, Cape Verde                      | State-owned core banking system              |Java 26 + Spring Boot, team of 4
+------- |
 | 2025      | IT Consultant                    | ADELANTE Knowledge & Development, Madrid | Climate budget module · Excel-to-system API               |
-| 2025      | Java Consultant / System Analyst | CONTEXT – Solutions LDA, Cape Verde      | IGRPWEB multi-tenant platform · 100% fiscal compliance    |
-| 2017–2025 | Senior System Developer          | Ministry of Finance, Cape Verde          | **97% cycle reduction · 75% query perf · 40% dev cycles** |
+| 2025      | Java Consultant / System Analyst | CONTEXT – Solutions LDA, Cape Verde      | IGRPWEB multi-tenant platform · revenue module with budgetary control    |
+| 2017–2025 | System Developer / Analyst       | Ministry of Finance, Cape Verde          | **3 weeks -> 4 hours· 75% faster reports** |
 | 2016      | Junior System Developer          | Ministry of Finance, Cape Verde          | 200+ investment projects evaluated                        |
 
 ---
 
-## 🎓 Education & Certifications
+## 🎓 Education 
 
-- 🎓 **BSc Computer Science** — Universidade de Mindelo, Cape Verde (2009–2015)
+- 🎓 **Management Information Systems** — Universidade de Mindelo, Cape Verde (2009–2015)
   - Recognised as Norwegian bachelor equivalent by HK-dir (2024)
-- 📜 **SQL Tuning, Advanced PL/SQL & Cloud Integration** — Oracle University (2022)
-- 🇳🇴 **Norwegian B1/B2** — Oslo Voksenopplæring Helsfyr (2023–2025)
-- 🔄 **Java & Spring Boot Advanced** — Kubernetes, Kafka, AWS, CI/CD (2026, ongoing)
+  - 🇳🇴 **Norwegian B1/B2** — Oslo Voksenopplæring Helsfyr (2023–2025)
 
+---
+
+---
+## Certifications
+- 🔄 **DevOps** – Rocketseat (2026, in progress): Docker and Terraform/IaC completed; CI/CD in progress.
+- **Kotlin Fundamentals** – Rocketseat (nov. 2026)- null safety, data/sealed classes, collections, lambdas, and higher-order functions.
+- **Microservices with Spring Cloud** – Rocketseat (Apr. 2026, 3 hours): inter-service communication, Eureka Server, OpenFeign, RestTemplate, Spring Cloud Gateway, Docker.
+- **Java & Spring Boot ** — Rocketseat (2026)- Spring Data JPA, Spring Security, Swagger/OpenAPI, JUnit og Mockito, SonarQube og JaCoCo, Prometheus og Grafana, deploy på AWS.
+- 📜 **SQL Tuning, Advanced PL/SQL & Cloud Integration** — Oracle University (2022)
 ---
 
 ## 🤖 AI in my Workflow
 
 I use AI tools daily to write better code and be more productive:
 
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=github&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_CLI-4285F4?style=flat-square&logo=google&logoColor=white)
@@ -165,30 +172,15 @@ I use AI tools daily to write better code and be more productive:
 | Language      | Level  |
 | ------------- | ------ |
 | 🇵🇹 Portuguese | Native |
-| 🇬🇧 English    | B1     |
-| 🇳🇴 Norwegian  | B2     |
-
+| 🇳🇴 Norwegian  | spoken B2, listening B2, written B1, reading B1 (Norskprøven)|
+| 🇬🇧 English    | B limited working / B1 reading     |
 ---
+
 
 <div align="center">
 
 **🎵 See my full portfolio →** [leonildo-portfolio-ten.vercel.app](https://leonildo-portfolio-ten.vercel.app/no)
 
-_Senior Backend Developer · Java & Spring Boot · Oslo, Norway_
-
-</div>
-uage | Level |
-|----------|-------|
-| 🇵🇹 Portuguese | Native |
-| 🇬🇧 English | B1 |
-| 🇳🇴 Norwegian | B2 |
-
----
-
-<div align="center">
-
-**🎵 See my full portfolio →** [leonildo-portfolio-ten.vercel.app](https://leonildo-portfolio-ten.vercel.app/no)
-
-*Senior Backend Developer · Java & Spring Boot · Oslo, Norway*
+*Systems Developer (Java) · Oslo, Norway*
 
 </div>

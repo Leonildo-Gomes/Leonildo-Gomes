@@ -82,7 +82,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 ![PL/SQL](https://img.shields.io/badge/PL/SQL-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=Hibernate&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
-![REST](https://img.shields.io/badge/REST-02569B?style=flat-square&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API_FULL-02569B?style=flat-square&logoColor=white)
 ![BPMN](https://img.shields.io/badge/BPMN_2.0-FF6B35?style=flat-square&logoColor=white)
 ![SQL Tuning](https://img.shields.io/badge/SQL_Tuning-F80000?style=flat-square&logo=oracle&logoColor=white)
 
@@ -93,7 +93,7 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white)
 ![Mockito](https://img.shields.io/badge/Mockito-75B742?style=flat-square&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -126,12 +126,11 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 ## 💼 Professional Experience
 
 | Period    | Role                             | Company                                  | Key Impact                                                            |
-| --------- | -------------------------------- | ---------------------------------------- | --------------------------------------------------------------------- | -------------------------------- |
-| 2026      | Senior Java Developer            | OPENTEC, Cape Verde                      | State-owned core banking system                                       | Java 26 + Spring Boot, team of 4 |
-| -------   |
+| --------- | -------------------------------- | ---------------------------------------- | --------------------------------------------------------------------- |
+| 2026      | Senior Java Developer            | OPENTEC, Cape Verde                      | State-owned core banking system · Spring Boot, team of 4              |
 | 2025      | IT Consultant                    | ADELANTE Knowledge & Development, Madrid | Climate budget module · Excel-to-system API                           |
 | 2025      | Java Consultant / System Analyst | CONTEXT – Solutions LDA, Cape Verde      | IGRPWEB multi-tenant platform · revenue module with budgetary control |
-| 2017–2025 | System Developer / Analyst       | Ministry of Finance, Cape Verde          | **3 weeks -> 4 hours· 75% faster reports**                            |
+| 2017–2025 | System Developer / Analyst       | Ministry of Finance, Cape Verde          | **3 weeks → 4 hours · 75% faster reports**                            |
 | 2016      | Junior System Developer          | Ministry of Finance, Cape Verde          | 200+ investment projects evaluated                                    |
 
 ---

@@ -32,7 +32,7 @@
 
 I'm a backend Java developer with 10 years of experience in public-sector finance and budgeting systems in Cape Verde: Java Enterprise (IGRPWEB), Oracle PL/SQL, system integration and performance optimization. In 2026 I worked with Spring Boot and Spring Security on a core banking system for the national Treasury, in a team of four developers.
 
-> _"I want my code to have a real impact on people's lives. I'd rather build a system that serves 700+ users in 9 locations and cuts a 3-week approval process to 4 hours than an app with millions of users and no purpose."_
+> _"I want my code to make a real difference for people. One of the systems I'm most proud of cut the approval time for budget changes from 3 weeks to 4 hours for over 700 users."_
 
 Based in Oslo, Norway, and available immediately for Java developer, backend developer and system developer roles. Norwegian: spoken B2, written B1 (Norskprøven).
 

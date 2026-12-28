@@ -48,9 +48,9 @@ Based in Oslo, Norway, and available immediately for Java developer, backend dev
 - 🗑️ **Elimination** of paper-based processes
 - 🏗️ **Stack:** Java Enterprise (IGRPWEB) · BPMN 2.0 (Activiti) · Oracle · PL/SQL · REST APIs
 
-### 🔐 [HR Biometric System](https://leonildo-portfolio-ten.vercel.app/no/projects/hr-biometric) `Confidential`
+### 🔐 [Absence Management System](https://leonildo-portfolio-ten.vercel.app/no/projects/hr-biometric) `Confidential`
 
-> Attendance management with biometric device integration via REST API
+> Absence management with biometric integration via REST API for 300+ employees
 
 - 📊 **1,000+ records/day**
 - 👥 **Absences for 300+ employees**
